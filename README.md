@@ -1,5 +1,7 @@
 # OmenTuner
 
+> Unfortunately, this page is not available in English yet. You can translate it yourself, for example with your browser's built-in translator.
+
 Лёгкая замена Omen Gaming Hub для **HP OMEN Laptop 15-en1xxx** (Ryzen 9 5900HX + RTX 3070 Laptop).
 Управление вентиляторами, мониторинг температур, режимы производительности и питание видеокарты —
 без фоновых служб, аккаунтов и рекламы.
